@@ -1,0 +1,16 @@
+# Custom Dictionary Words
+aanemia
+Appetitte
+chol
+Cholestroal
+exang
+flourosopy
+kindey
+Mulitple
+oldpeak
+peda
+restecg
+reversable
+thal
+thalach
+trestbps
